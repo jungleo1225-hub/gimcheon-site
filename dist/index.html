@@ -157,5 +157,29 @@
   <footer><div class="wrap"><div class="foot"><strong>SK텔레콤 김천신음점 · PS&M</strong><a href="https://tworldfriends.co.kr/D151440337" target="_blank" rel="noopener">김천신음점 T world 프렌즈 ↗</a></div><p class="subnote">방문·전화 상담 예약은 T world 프렌즈에서 접수합니다. 궁금한 점은 전화·네이버 톡톡·카카오톡으로 문의해 주세요.</p><p>가격·재고 실시간 연동 없음 · 콘텐츠 정리 2026.12.02 · 영업시간은 매장 안내 기준</p></div></footer>
   <div class="mobile-bar"><a class="call" href="tel:07074702495">전화</a><a class="talk" href="https://talk.naver.com/W4KWY6" target="_blank" rel="noopener">톡톡 상담</a><a class="kakao" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">카톡 문의</a><a class="chat" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a></div>
 <script src="guide.js"></script>
+<script>
+/* 행사 기간이 끝나면 12월 행사 영역을 자동으로 숨깁니다. 다음 달 행사로 바꿀 때 이 날짜도 함께 바꿉니다. */
+(function(){
+  var PROMO_END = new Date('2027-01-01T00:00:00+09:00'); // 한국 시간 2026-12-31 24:00
+  if (Date.now() < PROMO_END.getTime()) return;
+  var ids = ['december','s26-sale','iphone-sale','december-lucky','december-experience','december-family'];
+  ids.forEach(function(id){ var el = document.getElementById(id); if (el) el.hidden = true; });
+  document.querySelectorAll('a[href]').forEach(function(a){
+    var h = a.getAttribute('href');
+    if (h.charAt(0) === '#' && ids.indexOf(h.slice(1)) > -1 && a.closest('.nav')) a.hidden = true;
+  });
+  var main = document.getElementById('top');
+  var box = document.createElement('section');
+  box.id = 'promo-ended';
+  box.setAttribute('style','padding:28px 0;background:#fff5d9;border-bottom:1px solid #eadfbf');
+  box.innerHTML = '<div class="wrap"><p style="margin:0 0 6px;font-weight:800;color:#861f20">이달의 행사 안내</p>'
+    + '<h2 style="margin:0 0 8px;font-size:1.5rem;line-height:1.35">새 행사를 준비하고 있어요.</h2>'
+    + '<p style="margin:0 0 16px;line-height:1.7">지난 행사는 마감되었습니다. 지금 적용되는 가격과 혜택은 전화나 카카오톡으로 문의해 주세요.</p>'
+    + '<p style="margin:0;display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="tel:07074702495">전화 문의</a> <a class="btn" href="http://pf.kakao.com/_xhCxcLG/chat">카카오톡 문의</a></p></div>';
+  if (main) main.insertBefore(box, main.firstChild);
+  if (ids.indexOf(location.hash.slice(1)) > -1) box.scrollIntoView();
+})();
+</script>
+
 </body>
 </html>
