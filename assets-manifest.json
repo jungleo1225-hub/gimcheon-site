@@ -1,0 +1,156 @@
+[
+  {
+    "path": "dist/assets/december-family.webp",
+    "used_in_current_page": true,
+    "size_bytes": 91038,
+    "sha256": "8a4ef570d17808466661667ce96892ff84994a8d6643a77633f8f28a3abf308e",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-family.webp"
+  },
+  {
+    "path": "dist/assets/december-flip8.png",
+    "used_in_current_page": true,
+    "size_bytes": 5816802,
+    "sha256": "5921362e11a6d0d18c86c061c74f0e57106ed12f79406f758270f3a65f2a82cf",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-flip8.png"
+  },
+  {
+    "path": "dist/assets/december-fold8.png",
+    "used_in_current_page": true,
+    "size_bytes": 5582077,
+    "sha256": "eea8b97291d6cdf402c6409173485d2261bdb1769a803f8cf25c402800d8ced9",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-fold8.png"
+  },
+  {
+    "path": "dist/assets/december-iphone.webp",
+    "used_in_current_page": true,
+    "size_bytes": 77294,
+    "sha256": "17eb32e0705aff76da11eeb35b9704ec96ae8a9623a55b3287a160323daf39e0",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-iphone.webp"
+  },
+  {
+    "path": "dist/assets/december-lucky-draw.png",
+    "used_in_current_page": true,
+    "size_bytes": 5723178,
+    "sha256": "3eb4dc64ede21c220fbfb1c9c7bd42bbc810f48a0e09d7e9e0f123f29941c27c",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-lucky-draw.png"
+  },
+  {
+    "path": "dist/assets/december-s26.png",
+    "used_in_current_page": true,
+    "size_bytes": 4846516,
+    "sha256": "ad7d9075d0acd856939969787d26640367a70aa9b037d283026ba859a08e0a4c",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-s26.png"
+  },
+  {
+    "path": "dist/assets/december-tmas.webp",
+    "used_in_current_page": true,
+    "size_bytes": 86546,
+    "sha256": "8e734059fb886dceb3f29c1eded7cc0a6842660093b94de26e85dd102b4171c5",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-tmas.webp"
+  },
+  {
+    "path": "dist/assets/december-visit-benefits.webp",
+    "used_in_current_page": true,
+    "size_bytes": 119246,
+    "sha256": "8fb7f77f4627d970c7a7f13e95c93456cbc35690413cb56a7c12fd60fbf6eb49",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/december-visit-benefits.webp"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-plus-white.png",
+    "used_in_current_page": false,
+    "size_bytes": 815651,
+    "sha256": "6cec91a5959e30d6f9fb89660fa3ff0db1a522adbd8ac75a236d5c1b632c3ff2",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-plus-white.png"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-plus.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 43714,
+    "sha256": "260c551ab4342e8cb3b841e88b374b3887399ed1aa9247fbee82b256cf8e5d3e",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-plus.jpg"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-series-hero.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 110606,
+    "sha256": "c648b952bd57f21e16afc65ad05b80191103b4534c89ca8e163faf69a7e08cf2",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-series-hero.jpg"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-ultra-white.png",
+    "used_in_current_page": false,
+    "size_bytes": 816149,
+    "sha256": "1609bf8965262effe5d4faa6ffc8ded0444975b9e449d0571e76c3240ff80461",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-ultra-white.png"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-ultra.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 71857,
+    "sha256": "514c06e6cdbc573997b1f6cbc53c0b59755f027266adb915a8b8c36aee9680ef",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-ultra.jpg"
+  },
+  {
+    "path": "dist/assets/galaxy-s26-white.png",
+    "used_in_current_page": false,
+    "size_bytes": 791517,
+    "sha256": "5b04fcd6495a12f58b871b066d91a8e93caa2097267c936303b4ca2c2a81bd70",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26-white.png"
+  },
+  {
+    "path": "dist/assets/galaxy-s26.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 39207,
+    "sha256": "c8f34696be2f4d3f9dd0be8a3756e2dd41af7671a7bfb8567d3f8e05e17a14d5",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-s26.jpg"
+  },
+  {
+    "path": "dist/assets/galaxy-time-deal.png",
+    "used_in_current_page": false,
+    "size_bytes": 1308569,
+    "sha256": "fe921d850a02fbb827092cf4a4ebf19886499a1603ab9eaca20550184f4e7642",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/galaxy-time-deal.png"
+  },
+  {
+    "path": "dist/assets/iphone-duo-dark.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 36544,
+    "sha256": "db1f97e0fb51adac74eacaa2acf1dd526299d5b094b77df009713ab5120fb79e",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/iphone-duo-dark.jpg"
+  },
+  {
+    "path": "dist/assets/iphone-duo-light.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 40209,
+    "sha256": "307446611a316ede0612fa24d08fa20394d354d66c630bdf564f0cc848a509bd",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/iphone-duo-light.jpg"
+  },
+  {
+    "path": "dist/assets/november-student-family.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 374398,
+    "sha256": "bef582a4d8d2c530e4213b9168d102ba0153016aee85e64a24f96cedb33a448e",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/november-student-family.jpg"
+  },
+  {
+    "path": "dist/assets/og-duo-s26.png",
+    "used_in_current_page": false,
+    "size_bytes": 1216568,
+    "sha256": "6fa100f6b12a0979d3736051fbcdc429bff3545130144deee7db64e4a2bcdb6d",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/og-duo-s26.png"
+  },
+  {
+    "path": "dist/assets/skt-t-logo.jpg",
+    "used_in_current_page": true,
+    "size_bytes": 7587,
+    "sha256": "90978b1753f4896a9dd3d076f4e6e420038bd4f39494eed6e6585d6d705a2e17",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/skt-t-logo.jpg"
+  },
+  {
+    "path": "dist/assets/tlight-card.jpg",
+    "used_in_current_page": false,
+    "size_bytes": 17585,
+    "sha256": "f588786d181a59478271efd00e2f2e863b06939a20e7f897a10e3dee145b0e77",
+    "current_public_url": "https://skt.tuned-squid-9093.chatgpt.site/assets/tlight-card.jpg"
+  }
+]
