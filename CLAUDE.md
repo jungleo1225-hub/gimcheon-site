@@ -6,13 +6,14 @@
   DNS: A @ 185.199.108.153 / 109.153 / 110.153 / 111.153, CNAME www → jungleo1225-hub.github.io. Enforce HTTPS 켜짐.
   ChatGPT Sites용 TXT(_cf-custom-hostname, _openai-site-verification)는 GPT 해지 후 삭제 예정. 다른 레코드는 건드리지 않는다.
 - Pages 설정·도메인·DNS는 사용자만 바꿀 수 있다(이 환경에서 Pages API 차단). 값만 안내한다.
-- 본 페이지: dist/index.html(옛 디자인 v38). 2027-01-01 0시(KST) 이후 12월 행사 영역 자동 숨김 스크립트 포함.
-- 새 디자인 시안: dist/draft/index.html → https://김천신음점.kr/draft/ (noindex, robots.txt Disallow, GA 미집계).
-  본 페이지 교체는 사용자 확인 후에만. 교체 시: robots noindex 줄 삭제, 제목의 [시안] 삭제, 경로(../assets, img/) 조정, 옛 december.css·guide.js 정리.
-- 시안의 월간 행사 교체 방법: "이달의 행사 시작/끝" 주석 사이와 data-promo 요소만 바꾸고, 스크립트의 PROMO_END(KST)를 새 종료 시각으로 바꾼다.
-  포스터는 원본을 dist/assets에 두고, 화면용은 1200px webp로 변환해 dist/draft/img에 둔다(원본 PNG는 장당 5MB).
+- 본 페이지: dist/index.html = 새 디자인(2026-12-18 시안에서 교체). 인라인 CSS·JS 한 파일, 화면용 이미지는 dist/img/*.webp(1200px).
+  옛 디자인(v38)의 december.css·guide.js·index.html은 삭제됨(git 기록에 있음). 옛 공유 앵커(#top #december #s26-sale #iphone-sale #december-lucky #december-experience #december-family #guide #prepare #consult #visit)는 모두 유지.
+- 원본 포스터는 dist/assets(PNG 등)에 보관만 하고 페이지는 dist/img의 webp를 쓴다.
+- 아이폰 포스터(assets/december-iphone.webp, img/december-iphone.webp)는 사용자 요청으로 Air 가격만 1,254,000원 → 20만원으로 고쳐 그림(Noto Sans KR로 덧그림).
+- 새 시안이 필요하면 dist/draft/에 만든다(robots.txt Disallow, 페이지에 noindex, GA는 /draft/ 경로에서 자동으로 꺼짐).
+- 월간 행사 교체: index.html의 "이달의 행사 시작/끝" 주석 사이와 data-promo 요소만 바꾸고, 스크립트의 PROMO_END(KST)를 새 종료 시각으로 바꾼다.
 - 클릭 집계 이벤트 이름(store_action: phone_click, kakao_chat_click, naver_talk_click, consultation_booking_click, s26_details_open, iphone_details_open)은 통계 연속성을 위해 유지. 시안에 map_click 추가.
-- 매장 사진: 사용자가 보낸 매장 영상(2026-12-18)에서 잘라낸 dist/draft/img/way-*.webp, 공유 이미지 dist/assets/og-store.jpg(간판). 창문 가격 포스터가 보이는 장면은 쓰지 않는다.
+- 매장 사진: 사용자가 보낸 매장 영상(2026-12-18)에서 잘라낸 dist/img/way-*.webp, 공유 이미지 dist/assets/og-store.jpg(간판). 창문 가격 포스터가 보이는 장면은 쓰지 않는다.
 - 사용하지 않던 옛 이미지 13장은 삭제함(git 기록에 남아 있음).
 - 사용자는 휴대폰으로 Claude Code(클라우드 세션)에서 작업한다.
 

@@ -1,51 +1,57 @@
 [
   {
     "path": "dist/assets/december-family.webp",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 91038,
     "sha256": "8a4ef570d17808466661667ce96892ff84994a8d6643a77633f8f28a3abf308e"
   },
   {
     "path": "dist/assets/december-flip8.png",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 5816802,
     "sha256": "5921362e11a6d0d18c86c061c74f0e57106ed12f79406f758270f3a65f2a82cf"
   },
   {
     "path": "dist/assets/december-fold8.png",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 5582077,
     "sha256": "eea8b97291d6cdf402c6409173485d2261bdb1769a803f8cf25c402800d8ced9"
   },
   {
     "path": "dist/assets/december-iphone.webp",
-    "used_in_current_page": true,
-    "size_bytes": 77294,
-    "sha256": "17eb32e0705aff76da11eeb35b9704ec96ae8a9623a55b3287a160323daf39e0"
+    "used_in_current_page": false,
+    "size_bytes": 98214,
+    "sha256": "2ff77d8a5f31af5013cc3e1ba3652748236099acefb4015ebd42c209c2b09ff0"
   },
   {
     "path": "dist/assets/december-lucky-draw.png",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 5723178,
     "sha256": "3eb4dc64ede21c220fbfb1c9c7bd42bbc810f48a0e09d7e9e0f123f29941c27c"
   },
   {
     "path": "dist/assets/december-s26.png",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 4846516,
     "sha256": "ad7d9075d0acd856939969787d26640367a70aa9b037d283026ba859a08e0a4c"
   },
   {
     "path": "dist/assets/december-tmas.webp",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 86546,
     "sha256": "8e734059fb886dceb3f29c1eded7cc0a6842660093b94de26e85dd102b4171c5"
   },
   {
     "path": "dist/assets/december-visit-benefits.webp",
-    "used_in_current_page": true,
+    "used_in_current_page": false,
     "size_bytes": 119246,
     "sha256": "8fb7f77f4627d970c7a7f13e95c93456cbc35690413cb56a7c12fd60fbf6eb49"
+  },
+  {
+    "path": "dist/assets/og-store.jpg",
+    "used_in_current_page": true,
+    "size_bytes": 40308,
+    "sha256": "6c8c930d74d52989338e81f00f2699ffb5e10ea3df940d178c965895f0a02359"
   },
   {
     "path": "dist/assets/skt-t-logo.jpg",
@@ -54,10 +60,69 @@
     "sha256": "90978b1753f4896a9dd3d076f4e6e420038bd4f39494eed6e6585d6d705a2e17"
   },
   {
-    "path": "dist/assets/og-store.jpg",
-    "used_in_current_page": false,
-    "note": "새 디자인의 링크 공유 미리보기 이미지 (매장 간판)",
-    "size_bytes": 40308,
-    "sha256": "6c8c930d74d52989338e81f00f2699ffb5e10ea3df940d178c965895f0a02359"
+    "path": "dist/img/december-family.webp",
+    "used_in_current_page": true,
+    "size_bytes": 74238,
+    "sha256": "2ff1724f571d291ddd8fb4939aa2626094d81f42d4245c48ca12386118c050f9"
+  },
+  {
+    "path": "dist/img/december-flip8.webp",
+    "used_in_current_page": true,
+    "size_bytes": 92480,
+    "sha256": "7bfb869cf3a1f13d43d1713dbd7734b197332b2321d26c05f33185b8f6519254"
+  },
+  {
+    "path": "dist/img/december-fold8.webp",
+    "used_in_current_page": true,
+    "size_bytes": 87730,
+    "sha256": "8e64f5d2bcf1594a3f20af5b3219fce63e2ec629f12eb022ae9bd5da72bb1f0c"
+  },
+  {
+    "path": "dist/img/december-iphone.webp",
+    "used_in_current_page": true,
+    "size_bytes": 63912,
+    "sha256": "2976a8da08d564f886b34f1bf84caaed0c594e28e7b263da8e4c00b108c22340"
+  },
+  {
+    "path": "dist/img/december-lucky-draw.webp",
+    "used_in_current_page": true,
+    "size_bytes": 107742,
+    "sha256": "653d286f61490a4fa6bce5d8b35f129620a50540def3ec1151c51137df4ec132"
+  },
+  {
+    "path": "dist/img/december-s26.webp",
+    "used_in_current_page": true,
+    "size_bytes": 89742,
+    "sha256": "83bf0d39b567554146210741848772ffd61ed2024b886b0ace5309e0f96c1496"
+  },
+  {
+    "path": "dist/img/december-tmas.webp",
+    "used_in_current_page": true,
+    "size_bytes": 68402,
+    "sha256": "ae4379a525228c86c728ba8ae80a049c86416004a7c69791b3c0b3a6a9de9b8c"
+  },
+  {
+    "path": "dist/img/december-visit-benefits.webp",
+    "used_in_current_page": true,
+    "size_bytes": 94192,
+    "sha256": "6b50a094f649ee605e2805398aad9b0db75af865171581b5b77898fa7aabe11d"
+  },
+  {
+    "path": "dist/img/way-front.webp",
+    "used_in_current_page": true,
+    "size_bytes": 14062,
+    "sha256": "44fb31aafeb9faf11591064dec19130bd8a76c5eaa916eb03b462ab2648988d0"
+  },
+  {
+    "path": "dist/img/way-parking.webp",
+    "used_in_current_page": true,
+    "size_bytes": 64386,
+    "sha256": "2ae191c071b9772a0ce65551797731a068c637d6c6c4efa56cba8cf2d7e9b2b9"
+  },
+  {
+    "path": "dist/img/way-starbucks.webp",
+    "used_in_current_page": true,
+    "size_bytes": 100442,
+    "sha256": "6af7c69fae2034aab49bc45774466f2cb49965646ffd87a97051692f6c645375"
   }
 ]
