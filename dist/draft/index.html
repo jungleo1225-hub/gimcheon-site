@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>[시안] SK텔레콤 김천신음점</title>
+<meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff4f25'/%3E%3Cpath d='M17 19h30v8H36v22h-8V27H17z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --card:#fff; --ink:#16181d; --sub:#5d6068; --line:#e7e2d9;
+  --red:#b8232b; --red-soft:#fbeceb; --green:#1d5a40; --green-soft:#e8f1ec;
+  --gold:#f2c94c; --kakao:#fee500; --naver:#03c75a;
+  --r:18px; --wrap:720px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;padding-bottom:84px;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:20px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+:focus-visible{outline:3px solid #2c6bed;outline-offset:2px;border-radius:6px}
+
+/* 시안 표시 */
+.draft-note{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+
+/* 헤더 */
+.top{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:58px}
+.top img{width:32px;height:32px;border-radius:9px}
+.top b{font-size:17px;font-weight:900;letter-spacing:-.02em}
+.top nav{margin-left:auto;display:flex;gap:4px}
+.top nav a{font-size:14px;font-weight:700;text-decoration:none;padding:7px 10px;border-radius:999px;color:var(--sub)}
+.top nav a:hover{background:#efe9df;color:var(--ink)}
+@media (max-width:520px){.top nav a:not(.call){display:none}}
+.top nav a.call{background:var(--ink);color:#fff}
+
+/* 첫 화면 */
+.hero{padding-block:30px 4px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--red);background:var(--red-soft);padding:5px 11px;border-radius:999px}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+.hero h1{font-size:clamp(30px,8vw,44px);line-height:1.25;letter-spacing:-.045em;font-weight:900;margin:16px 0 12px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p.lead{margin:0;color:var(--sub);font-size:17px}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0 0}
+.quick a{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;transition:transform .15s}
+.quick a:hover{transform:translateY(-2px)}
+.quick span{font-size:13px;color:var(--sub);font-weight:500}
+.quick strong{font-size:22px;font-weight:900;line-height:1.2}
+.quick small{font-size:12px;color:var(--sub)}
+.store-line{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;padding:0;list-style:none;font-size:14px;color:var(--sub)}
+.store-line li::before{content:"· ";color:#b9b2a6}
+.store-line li:first-child::before{content:""}
+
+/* 섹션 공통 */
+section{padding-block:52px 0}
+.eyebrow{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.02em;margin:0 0 6px}
+h2{font-size:clamp(24px,6vw,30px);line-height:1.3;letter-spacing:-.04em;font-weight:900;margin:0 0 10px}
+.desc{color:var(--sub);margin:0 0 18px}
+.cond{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.cond li{font-size:13px;font-weight:700;background:#efe9df;border-radius:8px;padding:4px 9px}
+.fine{font-size:13px;color:var(--sub);margin:14px 0 0}
+
+/* 특가 카드 */
+.deals{display:grid;gap:12px}
+.deal{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.deal .thumb{position:relative;border:0;padding:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;aspect-ratio:1}
+.deal .thumb img{width:100%;height:100%;object-fit:cover}
+.deal .thumb .ip{display:block;width:100%;height:100%;background:#f3f3fd url("img/december-iphone.webp") no-repeat 50% 52.64%/384% auto}
+.deal .thumb .gx{display:block;width:100%;height:100%;background:#7e1d20 no-repeat 20% 62%/230% auto}
+.deal .thumb .ip.air{background-position-x:8.27%}.deal .thumb .ip.pro18{background-position-x:91.73%}
+.deal .thumb span:not(.ip):not(.gx){position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;padding:2px 6px;border-radius:6px}
+.deal h3{margin:0;font-size:17px;font-weight:700;letter-spacing:-.02em}
+.price{display:flex;align-items:baseline;gap:8px;margin:2px 0 4px}
+.price strong{font-size:32px;font-weight:900;line-height:1.1;color:var(--red)}
+.price strong small{font-size:17px;margin-left:1px}
+.price s{font-size:15px;color:#9a968e}
+.deal p{margin:0;font-size:13px;color:var(--sub)}
+.ask{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:14px;font-weight:700;text-decoration:none;background:var(--kakao);color:#191600;border-radius:10px;padding:8px 12px}
+.ask::before{content:"";width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23191600' d='M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.6 10-8S17.5 3 12 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (min-width:640px){.deal{grid-template-columns:128px 1fr}}
+
+/* 혜택 */
+.perks{display:grid;gap:12px}
+@media (min-width:640px){.perks{grid-template-columns:1fr 1fr}}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column}
+.perk.wide{grid-column:1/-1}
+.perk .label{font-size:13px;font-weight:700;color:var(--green);margin:0 0 4px}
+.perk h3{margin:0 0 8px;font-size:20px;letter-spacing:-.03em;line-height:1.35}
+.perk h3 strong{color:var(--red)}
+.perk p{margin:0 0 8px;font-size:14px;color:var(--sub)}
+.perk ol,.perk ul{margin:4px 0 10px;padding-left:20px;font-size:14px}
+.perk .more{margin-top:auto;font-size:13px;font-weight:700;color:var(--sub);background:none;border:0;padding:6px 0 0;text-align:left;cursor:zoom-in;text-decoration:underline;text-underline-offset:3px;font-family:inherit}
+.prizes{list-style:none;padding:0!important;margin:6px 0 12px!important;display:grid;gap:6px}
+.prizes li{display:flex;justify-content:space-between;gap:10px;background:#f6f2eb;border-radius:10px;padding:9px 12px}
+.prizes b{color:var(--red);font-weight:900;white-space:nowrap}
+.family{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.family div{background:var(--green-soft);border-radius:12px;padding:10px 6px;text-align:center}
+.family span{display:block;font-size:13px;color:var(--green);font-weight:700}
+.family strong{font-size:18px;font-weight:900}
+
+/* 상담 */
+.topics{display:grid;gap:8px}
+.topics details{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.topics summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:700;display:flex;align-items:center;gap:12px}
+.topics summary::-webkit-details-marker{display:none}
+.topics summary::after{content:"+";margin-left:auto;font-size:22px;font-weight:400;color:var(--sub);line-height:1}
+.topics details[open] summary::after{content:"–"}
+.topics summary i{font-style:normal;font-size:13px;color:var(--red);font-weight:900;width:22px}
+.topics .body{padding:0 18px 18px 52px;font-size:15px;color:var(--sub)}
+.topics .body p{margin:0 0 10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:14px;text-decoration:none;border-radius:12px;padding:10px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* 방문 준비 */
+.prep{display:grid;gap:12px}
+@media (min-width:640px){.prep{grid-template-columns:1fr 1fr}}
+.prep div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.prep h3{margin:0 0 8px;font-size:17px}
+.prep ul{margin:0;padding:0;list-style:none;font-size:15px}
+.prep li{padding:6px 0 6px 26px;position:relative;border-top:1px dashed var(--line)}
+.prep li:first-child{border-top:0}
+.prep li::before{content:"";position:absolute;left:2px;top:12px;width:13px;height:7px;border-left:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(-45deg)}
+.faq{margin-top:12px}
+.faq .body{padding-left:18px}
+
+/* 오시는 길 */
+.visit{background:var(--ink);color:#fff;border-radius:24px;padding:26px 22px;margin-top:4px}
+.visit h2{color:#fff}
+.visit dl{display:grid;grid-template-columns:72px 1fr;gap:10px 12px;margin:16px 0 20px;font-size:15px}
+.visit dt{color:#a9acb4}
+.visit dd{margin:0;font-weight:700}
+.visit dd small{display:block;font-weight:400;color:#a9acb4;font-size:13px}
+.visit .btn{background:#fff;color:var(--ink);border-color:#fff}
+.visit .btn.ghost{background:transparent;color:#fff;border-color:#4a4d55}
+
+footer{padding:36px 0 20px;font-size:13px;color:var(--sub)}
+footer p{margin:4px 0}
+
+/* 하단 고정 메뉴 */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+.dock .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-inline:0}
+.dock a{display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;font-size:12px;font-weight:700;padding:7px 0;border-radius:12px}
+.dock a svg{width:22px;height:22px}
+.dock .d-call{background:var(--ink);color:#fff}
+.dock .d-talk{background:var(--naver);color:#fff}
+.dock .d-kakao{background:var(--kakao);color:#191600}
+.dock .d-book{background:var(--red);color:#fff}
+
+/* 포스터 크게 보기 */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,640px);max-height:90vh}
+dialog::backdrop{background:rgba(10,10,12,.85)}
+dialog img{max-height:82vh;width:auto;margin:0 auto;border-radius:12px}
+dialog button{display:block;margin:12px auto 0;background:#fff;border:0;border-radius:999px;padding:9px 22px;font-weight:700;font-family:inherit;font-size:15px;cursor:pointer}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.quick a{transition:none}}
+</style>
+</head>
+<body>
+<div class="draft-note">새 디자인 시안입니다 · 실제 홈페이지는 아직 그대로예요</div>
+
+<header class="top">
+  <div class="wrap">
+    <img src="../assets/skt-t-logo.jpg" alt="">
+    <b>SK텔레콤 김천신음점</b>
+    <nav aria-label="바로가기">
+      <a href="#deals">특가</a>
+      <a href="#perks">혜택</a>
+      <a href="#visit">오시는 길</a>
+      <a class="call" href="tel:07074702495">전화</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="tag">12월 혜택 · 12.31까지</span>
+    <h1>올해 마지막 휴대폰 교체,<br><em>김천신음점</em>에서 하세요.</h1>
+    <p class="lead">갤럭시·아이폰 연말 특가부터 가족 이동 혜택까지, 우리 집 통신비에 맞춰 같이 계산해 드려요.</p>
+    <div class="quick">
+      <a href="#s26-sale"><span>갤럭시 S26</span><strong class="num">31만원</strong><small>선착순 5명</small></a>
+      <a href="#iphone-sale"><span>아이폰 Air</span><strong class="num">40만원</strong><small>제휴카드 없이</small></a>
+      <a href="#december-family"><span>가족 이동</span><strong class="num">125만원</strong><small>5명 결합 시 최대</small></a>
+    </div>
+    <ul class="store-line">
+      <li>김천 시청로 49 · 신음동 스타벅스 옆</li>
+      <li>09:30–19:30</li>
+      <li>매장 뒤 주차</li>
+    </ul>
+  </div>
+
+  <div id="deals"></div>
+  <section id="s26-sale" class="wrap reveal">
+    <p class="eyebrow">WISH YOUR GALAXY</p>
+    <h2>갤럭시 3종 선착순 특가</h2>
+    <p class="desc">모델별 선착순 5명. 사진을 누르면 행사 포스터를 크게 볼 수 있어요.</p>
+    <ul class="cond">
+      <li>기기변경</li><li>공통지원금</li><li>24개월 약정</li><li>베스트109 요금제 (월 109,000원)</li><li>256GB 기준</li>
+    </ul>
+    <div class="deals">
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-s26.webp" aria-label="갤럭시 S26 행사 포스터 크게 보기"><span class="gx" style="background-image:url(img/december-s26.webp)"></span><span>크게</span></button>
+        <div>
+          <h3>갤럭시 S26</h3>
+          <div class="price"><strong class="num">31<small>만원</small></strong></div>
+          <p>공통지원금 60만원 + 추가지원금 35만원</p>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-flip8.webp" aria-label="갤럭시 Z Flip8 행사 포스터 크게 보기"><span class="gx" style="background-image:url(img/december-flip8.webp)"></span><span>크게</span></button>
+        <div>
+          <h3>갤럭시 Z Flip8</h3>
+          <div class="price"><strong class="num">79<small>만원</small></strong></div>
+          <p>공통지원금 50만원 + 추가지원금 40만원</p>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-fold8.webp" aria-label="갤럭시 Z Fold8 행사 포스터 크게 보기"><span class="gx" style="background-image:url(img/december-fold8.webp)"></span><span>크게</span></button>
+        <div>
+          <h3>갤럭시 Z Fold8</h3>
+          <div class="price"><strong class="num">123<small>만원</small></strong></div>
+          <p>공통지원금 60만원 + 추가지원금 45만원</p>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+    </div>
+    <p class="fine">행사 포스터 기준 안내가입니다. 선착순 마감 여부, 색상별 재고, 최종 구매 금액과 요금제 유지 조건은 매장에서 확인해 주세요.</p>
+  </section>
+
+  <section id="iphone-sale" class="wrap reveal">
+    <p class="eyebrow">GOOD BYE 2026</p>
+    <h2>아이폰 연말 특별가격</h2>
+    <p class="desc">지정 요금제를 6개월 쓰시면 단말 할인이 적용돼요. 제휴카드는 필요 없어요.</p>
+    <div class="deals">
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-iphone.webp" aria-label="아이폰 행사 포스터 크게 보기"><span class="ip air"></span><span>크게</span></button>
+        <div>
+          <h3>아이폰 Air</h3>
+          <div class="price"><s class="num">158만원</s><strong class="num">40<small>만원</small></strong></div>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-iphone.webp" aria-label="아이폰 행사 포스터 크게 보기"><span class="ip"></span><span>크게</span></button>
+        <div>
+          <h3>아이폰 15 프로</h3>
+          <div class="price"><s class="num">154만원</s><strong class="num">55<small>만원</small></strong></div>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+      <article class="deal">
+        <button class="thumb" type="button" data-full="img/december-iphone.webp" aria-label="아이폰 행사 포스터 크게 보기"><span class="ip pro18"></span><span>크게</span></button>
+        <div>
+          <h3>아이폰 18 프로</h3>
+          <div class="price"><s class="num">199만원</s><strong class="num">134<small>만원</small></strong></div>
+          <a class="ask" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">재고 문의</a>
+        </div>
+      </article>
+    </div>
+    <p class="fine">재고와 상세 조건은 매장에 문의해 주세요.</p>
+  </section>
+
+  <section id="perks" class="wrap reveal">
+    <p class="eyebrow">함께 받는 혜택</p>
+    <h2>12월에 오시면 더 챙겨 가세요</h2>
+    <div class="perks">
+      <article class="perk wide" id="december-family">
+        <p class="label">쓰던 폰 그대로 SKT로</p>
+        <h3>가족이 함께 옮기면 현금 최대 <strong class="num">125만원</strong></h3>
+        <div class="family">
+          <div><span>2명</span><strong class="num">50만</strong></div>
+          <div><span>3명</span><strong class="num">75만</strong></div>
+          <div><span>4명</span><strong class="num">100만</strong></div>
+          <div><span>5명</span><strong class="num">125만</strong></div>
+        </div>
+        <p>통신사 이동 및 결합 고객 대상이에요. 회선별 요금제와 결합 가능 여부는 매장에서 안내해 드려요.</p>
+        <button class="more" type="button" data-full="img/december-family.webp">행사 포스터 보기</button>
+      </article>
+
+      <article class="perk" id="december-lucky">
+        <p class="label">럭키드로우 · 12.01–12.31</p>
+        <h3>갤럭시 경품 응모 기회</h3>
+        <p>폴더블8·S26 시리즈 구매 또는 신규 단골 등록 고객이 참여할 수 있어요.</p>
+        <ul class="prizes">
+          <li>1등 갤럭시 북6 프로 (40.6cm) <b class="num">30명</b></li>
+          <li>2등 갤럭시 탭 S12+ 5G <b class="num">70명</b></li>
+          <li>3등 갤럭시 버즈4 프로 <b class="num">330명</b></li>
+        </ul>
+        <p>캠페인 전체 당첨 인원이에요. 응모 방법은 매장에서 안내해 드려요.</p>
+        <button class="more" type="button" data-full="img/december-lucky-draw.webp">행사 포스터 보기</button>
+      </article>
+
+      <article class="perk" id="december-experience">
+        <p class="label">매장 AI 체험</p>
+        <h3>네이버페이 최대 <strong class="num">10,000</strong>포인트</h3>
+        <p>매장과 친구를 맺고 두 가지 미션에 참여한 뒤 응모해 주세요.</p>
+        <ol>
+          <li>매장에서 행운의 네잎클로버 찾기</li>
+          <li>갤럭시 포토 어시스트로 2027년 내 모습 만들기</li>
+        </ol>
+        <p>지급 기준과 응모 방법은 매장에서 안내해 드려요.</p>
+        <button class="more" type="button" data-full="img/december-visit-benefits.webp">행사 포스터 보기</button>
+      </article>
+
+      <article class="perk wide">
+        <p class="label">수험생 추가 추첨</p>
+        <h3>배달의민족 3만원 상품권, 3,000명 추첨</h3>
+        <p>2027학년도 수능 수험표 인증 고객 또는 2006~2008년생 고객 대상이에요. 당첨 시 증빙 서류가 필요할 수 있고, 결과는 2027년 1월 중 개별 안내 예정이에요.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="guide" class="wrap reveal">
+    <p class="eyebrow">맞춤 상담</p>
+    <h2>어떤 일로 오시나요?</h2>
+    <p class="desc">기기값만 보지 않고, 매달 나가는 요금과 가족·인터넷 결합까지 함께 봐 드려요.</p>
+    <div class="topics">
+      <details><summary><i>01</i>새 휴대폰으로 바꾸고 싶어요</summary><div class="body"><p>지금 쓰는 모델, 예산, 꼭 필요한 기능을 알려주세요. 기기값과 월 요금, 할인 조건을 같이 비교해 드려요.</p><div class="btns"><a class="btn dark" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a><a class="btn" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">카톡 문의</a></div></div></details>
+      <details><summary><i>02</i>폰은 그대로, SKT로 옮길래요</summary><div class="body"><p>쓰던 폰 그대로 통신사만 옮길 수 있어요. 가족이 함께 옮기면 이동 혜택이 커져요.</p><div class="btns"><a class="btn dark" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a><a class="btn" href="#december-family">가족 이동 혜택 보기</a></div></div></details>
+      <details><summary><i>03</i>가족 통신비를 점검하고 싶어요</summary><div class="body"><p>가족 회선 수와 최근 납부 금액을 알려주시면 요금제와 결합을 다시 맞춰 봐 드려요.</p><div class="btns"><a class="btn dark" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a></div></div></details>
+      <details><summary><i>04</i>부모님 휴대폰을 찾고 있어요</summary><div class="body"><p>글씨 크기, 통화 위주 사용, 사진 등 부모님 쓰시는 방식에 맞는 모델과 요금제를 추천해 드려요.</p><div class="btns"><a class="btn dark" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a></div></div></details>
+      <details><summary><i>05</i>인터넷·TV를 바꾸고 싶어요</summary><div class="body"><p>지금 쓰는 인터넷·TV 통신사와 약정 만료일을 알려주시면 휴대폰과 묶었을 때 혜택을 계산해 드려요.</p><div class="btns"><a class="btn dark" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener">상담 예약</a></div></div></details>
+      <details><summary><i>06</i>지금 폰을 더 써도 될까요?</summary><div class="body"><p>남은 할부금과 약정, 배터리 상태를 같이 보고 지금 바꾸는 게 나은지 같이 따져 봐 드려요.</p><div class="btns"><a class="btn" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">카톡으로 먼저 물어보기</a></div></div></details>
+    </div>
+  </section>
+
+  <section id="prepare" class="wrap reveal">
+    <p class="eyebrow">방문 준비</p>
+    <h2>미리 알면 상담이 빨라져요</h2>
+    <div class="prep">
+      <div>
+        <h3>알고 계시면 좋은 것</h3>
+        <ul>
+          <li>지금 쓰는 휴대폰 모델</li>
+          <li>통신사·요금제와 최근 월 납부금</li>
+          <li>약정 만료일과 남은 할부금</li>
+          <li>가족 회선·인터넷 통신사</li>
+          <li>관심 모델·용량·색상과 예산</li>
+        </ul>
+      </div>
+      <div>
+        <h3>개통하러 오실 때</h3>
+        <ul>
+          <li>신분증 지참 (필요 서류는 미리 문의)</li>
+          <li>미성년자·대리인 방문은 추가 서류 확인</li>
+          <li>사진·연락처 미리 백업</li>
+          <li>계정 비밀번호와 메신저 백업 확인</li>
+        </ul>
+      </div>
+    </div>
+    <div class="topics faq">
+      <details><summary>예약하면 원하는 색상과 재고가 확보되나요?</summary><div class="body"><p>상담 예약과 재고 확보는 별개예요. 방문 전에 전화나 카카오톡으로 재고를 확인해 주세요.</p></div></details>
+      <details><summary>아직 모델을 못 정했는데 예약해도 되나요?</summary><div class="body"><p>네. 예산과 평소 쓰는 방식을 알려주시면 비교해서 추천해 드려요.</p></div></details>
+      <details><summary>예약 확인이나 취소는 어떻게 하나요?</summary><div class="body"><p>T world 프렌즈 예약 화면의 ‘확인/취소’ 메뉴를 이용해 주세요. 전화 상담도 그 화면에서 선택할 수 있어요.</p></div></details>
+    </div>
+  </section>
+
+  <section id="visit" class="wrap reveal">
+    <div class="visit">
+      <p class="eyebrow" style="color:var(--gold)">오시는 길</p>
+      <h2>신음동 스타벅스 바로 옆이에요</h2>
+      <dl>
+        <dt>주소</dt><dd>경북 김천시 시청로 49, 1층<small>PS&amp;M 직영점</small></dd>
+        <dt>영업</dt><dd>09:30 – 19:30<small>휴무일은 전화나 예약 화면에서 확인해 주세요</small></dd>
+        <dt>주차</dt><dd>매장 뒤편 주차장</dd>
+        <dt>전화</dt><dd><a href="tel:07074702495" class="num">070-7470-2495</a></dd>
+      </dl>
+      <div class="btns">
+        <a class="btn" href="https://naver.me/FG3jYcHI" target="_blank" rel="noopener">네이버 지도·리뷰</a>
+        <a class="btn ghost" href="https://tworldfriends.co.kr/D151440337" target="_blank" rel="noopener">T world 프렌즈 매장</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><b>SK텔레콤 김천신음점</b> · PS&amp;M 직영점</p>
+  <p>가격·재고는 실시간으로 연동되지 않아요. 최종 조건은 매장에서 확인해 주세요.</p>
+</footer>
+
+<nav class="dock" aria-label="빠른 연락">
+  <div class="wrap">
+    <a class="d-call" href="tel:07074702495"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>전화</a>
+    <a class="d-talk" href="https://talk.naver.com/W4KWY6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg>톡톡</a>
+    <a class="d-kakao" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카톡</a>
+    <a class="d-book" href="https://tworldfriends.co.kr/D151440337/schedule" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 8v9h14v-9z"/></svg>예약</a>
+  </div>
+</nav>
+
+<dialog id="viewer" aria-label="행사 포스터">
+  <img alt="행사 포스터" src="">
+  <button type="button">닫기</button>
+</dialog>
+
+<script>
+(function () {
+  var dlg = document.getElementById('viewer');
+  var img = dlg.querySelector('img');
+  document.querySelectorAll('[data-full]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!dlg.showModal) { location.href = b.dataset.full; return; }
+      img.src = b.dataset.full;
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('button').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(function (el) { el.classList.add('on'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
