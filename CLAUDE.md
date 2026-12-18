@@ -4,7 +4,7 @@
 - 호스팅: GitHub Pages, 저장소 jungleo1225-hub/gimcheon-site. main에 올리면 .github/workflows/pages.yml이 dist/를 자동 게시(1~2분).
 - 도메인: 김천신음점.kr(xn--4k0b440bbhdowah0o.kr), 호스팅케이알에서 사용자가 직접 구매·관리. 네임서버 ns1~4.hosting.co.kr.
   DNS: A @ 185.199.108.153 / 109.153 / 110.153 / 111.153, CNAME www → jungleo1225-hub.github.io. Enforce HTTPS 켜짐.
-  ChatGPT Sites용 TXT(_cf-custom-hostname, _openai-site-verification)는 GPT 해지 후 삭제 예정. 다른 레코드는 건드리지 않는다.
+  2026-12-18 GPT 구독 해지, ChatGPT Sites용 TXT 2개 삭제 완료. 이제 ChatGPT Sites와는 무관. 위 A 4줄·CNAME 1줄은 유지.
 - Pages 설정·도메인·DNS는 사용자만 바꿀 수 있다(이 환경에서 Pages API 차단). 값만 안내한다.
 - 본 페이지: dist/index.html = 새 디자인(2026-12-18 시안에서 교체). 인라인 CSS·JS 한 파일, 화면용 이미지는 dist/img/*.webp(1200px).
   옛 디자인(v38)의 december.css·guide.js·index.html은 삭제됨(git 기록에 있음). 옛 공유 앵커(#top #december #s26-sale #iphone-sale #december-lucky #december-experience #december-family #guide #prepare #consult #visit)는 모두 유지.
