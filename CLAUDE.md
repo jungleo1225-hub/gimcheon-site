@@ -1,5 +1,22 @@
 # 김천신음점 홈페이지 · Claude 인수인계
 
+## 현재 운영 (2026-12-18 이전 완료) — 아래 옛 기록보다 우선
+- 호스팅: GitHub Pages, 저장소 jungleo1225-hub/gimcheon-site. main에 올리면 .github/workflows/pages.yml이 dist/를 자동 게시(1~2분).
+- 도메인: 김천신음점.kr(xn--4k0b440bbhdowah0o.kr), 호스팅케이알에서 사용자가 직접 구매·관리. 네임서버 ns1~4.hosting.co.kr.
+  DNS: A @ 185.199.108.153 / 109.153 / 110.153 / 111.153, CNAME www → jungleo1225-hub.github.io. Enforce HTTPS 켜짐.
+  ChatGPT Sites용 TXT(_cf-custom-hostname, _openai-site-verification)는 GPT 해지 후 삭제 예정. 다른 레코드는 건드리지 않는다.
+- Pages 설정·도메인·DNS는 사용자만 바꿀 수 있다(이 환경에서 Pages API 차단). 값만 안내한다.
+- 본 페이지: dist/index.html(옛 디자인 v38). 2027-01-01 0시(KST) 이후 12월 행사 영역 자동 숨김 스크립트 포함.
+- 새 디자인 시안: dist/draft/index.html → https://김천신음점.kr/draft/ (noindex, robots.txt Disallow, GA 미집계).
+  본 페이지 교체는 사용자 확인 후에만. 교체 시: robots noindex 줄 삭제, 제목의 [시안] 삭제, 경로(../assets, img/) 조정, 옛 december.css·guide.js 정리.
+- 시안의 월간 행사 교체 방법: "이달의 행사 시작/끝" 주석 사이와 data-promo 요소만 바꾸고, 스크립트의 PROMO_END(KST)를 새 종료 시각으로 바꾼다.
+  포스터는 원본을 dist/assets에 두고, 화면용은 1200px webp로 변환해 dist/draft/img에 둔다(원본 PNG는 장당 5MB).
+- 클릭 집계 이벤트 이름(store_action: phone_click, kakao_chat_click, naver_talk_click, consultation_booking_click, s26_details_open, iphone_details_open)은 통계 연속성을 위해 유지. 시안에 map_click 추가.
+- 매장 사진: 사용자가 보낸 매장 영상(2026-12-18)에서 잘라낸 dist/draft/img/way-*.webp, 공유 이미지 dist/assets/og-store.jpg(간판). 창문 가격 포스터가 보이는 장면은 쓰지 않는다.
+- 사용하지 않던 옛 이미지 13장은 삭제함(git 기록에 남아 있음).
+- 사용자는 휴대폰으로 Claude Code(클라우드 세션)에서 작업한다.
+
+
 ## 기준
 - 인수인계 작성일: 2026-12-18 (한국 시간)
 - 최신 확인된 게시 버전: 38 / 아이폰 연말 특가 게시일: 2026-12-16

@@ -4,8 +4,53 @@
 <meta charset="utf-8">
 <script>document.documentElement.className=document.documentElement.className.replace("no-js","js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 시안 전용: 본 페이지로 옮길 때 아래 robots 줄을 지우고 제목의 [시안]을 뺍니다 -->
 <meta name="robots" content="noindex, nofollow">
-<title>[시안] SK텔레콤 김천신음점</title>
+<title>[시안] SK텔레콤 김천신음점 | 김천 신음동 휴대폰 매장</title>
+<meta name="description" content="김천 신음동 스타벅스 옆 SK텔레콤 김천신음점(PS&amp;M 직영점). 휴대폰 교체, 쓰던 폰 그대로 SKT 이동, 가족 통신비 상담. 09:30–19:30, 매장 뒤편 주차.">
+<link rel="canonical" href="https://xn--4k0b440bbhdowah0o.kr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="SK텔레콤 김천신음점">
+<meta property="og:title" content="SK텔레콤 김천신음점 | 김천 신음동 스타벅스 옆">
+<meta property="og:description" content="이달의 휴대폰 특가와 가족 통신비 상담. 전화 070-7470-2495 · 09:30–19:30 · 매장 뒤편 주차">
+<meta property="og:url" content="https://xn--4k0b440bbhdowah0o.kr/">
+<meta property="og:image" content="https://xn--4k0b440bbhdowah0o.kr/assets/og-store.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PS&amp;M 김천신음점 매장 간판">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobilePhoneStore",
+  "name": "SK텔레콤 김천신음점",
+  "alternateName": "PS&M 김천신음점",
+  "url": "https://xn--4k0b440bbhdowah0o.kr/",
+  "image": "https://xn--4k0b440bbhdowah0o.kr/assets/og-store.jpg",
+  "telephone": "+82-70-7470-2495",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "시청로 49, 1층",
+    "addressLocality": "김천시",
+    "addressRegion": "경상북도",
+    "addressCountry": "KR"
+  },
+  "sameAs": ["https://naver.me/FG3jYcHI", "https://tworldfriends.co.kr/D151440337"]
+}
+</script>
+<script>
+/* 방문자 집계(Google Analytics 4). 시안 주소(/draft/)에서는 집계하지 않습니다. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+if (!/\/draft\//.test(location.pathname)) {
+  var ga = document.createElement('script'); ga.async = true;
+  ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-CS17HYDWDR';
+  document.head.appendChild(ga);
+  gtag('js', new Date());
+  gtag('config', 'G-CS17HYDWDR', { allow_google_signals: false, allow_ad_personalization_signals: false });
+}
+</script>
 <meta name="theme-color" content="#faf7f2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff4f25'/%3E%3Cpath d='M17 19h30v8H36v22h-8V27H17z' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -142,6 +187,15 @@ h2{font-size:clamp(24px,6vw,30px);line-height:1.3;letter-spacing:-.04em;font-wei
 .visit .btn{background:#fff;color:var(--ink);border-color:#fff}
 .visit .btn.ghost{background:transparent;color:#fff;border-color:#4a4d55}
 
+.way{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -22px 4px;padding:0 22px 6px;scrollbar-width:none}
+.way::-webkit-scrollbar{display:none}
+@media (min-width:640px){.way{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;overflow:visible;margin:14px 0 4px;padding:0}}
+.way figure{margin:0;scroll-snap-align:start}
+.way img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:#2a2c33}
+.way figcaption{font-size:14px;margin-top:8px;color:#d7d9de;display:flex;gap:8px;align-items:center}
+.way figcaption b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:12px;flex:none}
+.ended{background:var(--card);border:2px dashed var(--line);border-radius:var(--r);padding:24px 20px}
+[hidden]{display:none!important}
 footer{padding:36px 0 20px;font-size:13px;color:var(--sub)}
 footer p{margin:4px 0}
 
@@ -199,8 +253,8 @@ dialog[open]{animation:zoom .35s var(--spring)}
     <img src="../assets/skt-t-logo.jpg" alt="">
     <b>SK텔레콤 김천신음점</b>
     <nav aria-label="바로가기">
-      <a href="#deals">특가</a>
-      <a href="#perks">혜택</a>
+      <a href="#deals" data-promo>특가</a>
+      <a href="#perks" data-promo>혜택</a>
       <a href="#visit">오시는 길</a>
       <a class="call" href="tel:07074702495">전화</a>
     </nav>
@@ -209,14 +263,18 @@ dialog[open]{animation:zoom .35s var(--spring)}
 
 <main>
   <div class="wrap hero">
-    <span class="tag">12월 혜택 · 12.31까지</span>
-    <h1>올해 마지막 휴대폰 교체,<br><em>김천신음점</em>에서 하세요.</h1>
-    <p class="lead">갤럭시·아이폰 연말 특가부터 가족 이동 혜택까지, 우리 집 통신비에 맞춰 같이 계산해 드려요.</p>
-    <div class="quick">
+    <!-- ▼ 이달의 행사 요약 (매월 교체) -->
+    <span class="tag" data-promo>12월 혜택 · 12.31까지</span>
+    <!-- ▲ -->
+    <h1>휴대폰 바꿀 때,<br><em>김천신음점</em>에서 같이 따져봐요.</h1>
+    <p class="lead">기기값만 보지 않고 매달 나가는 요금과 가족 결합까지, 우리 집 통신비에 맞춰 계산해 드려요.</p>
+    <!-- ▼ 이달의 행사 요약 (매월 교체) -->
+    <div class="quick" data-promo>
       <a href="#s26-sale"><span>갤럭시 S26</span><strong class="num">31만원</strong><small>선착순 5명</small></a>
       <a href="#iphone-sale"><span>아이폰 Air</span><strong class="num">40만원</strong><small>제휴카드 없이</small></a>
       <a href="#december-family"><span>가족 이동</span><strong class="num">125만원</strong><small>5명 결합 시 최대</small></a>
     </div>
+    <!-- ▲ -->
     <ul class="store-line">
       <li>김천 시청로 49 · 신음동 스타벅스 옆</li>
       <li>09:30–19:30</li>
@@ -224,8 +282,19 @@ dialog[open]{animation:zoom .35s var(--spring)}
     </ul>
   </div>
 
-  <div id="deals"></div>
-  <section id="s26-sale" class="wrap">
+  <!-- 행사가 끝나면 자동으로 보이는 안내 -->
+  <section id="promo-ended" class="wrap" hidden>
+    <div class="ended">
+      <p class="eyebrow">이달의 행사</p>
+      <h2>새 행사를 준비하고 있어요</h2>
+      <p class="desc">지난 행사는 마감되었어요. 지금 적용되는 가격과 혜택은 전화나 카카오톡으로 물어봐 주세요.</p>
+      <div class="btns"><a class="btn dark" href="tel:07074702495">전화 문의</a><a class="btn" href="http://pf.kakao.com/_xhCxcLG/chat" target="_blank" rel="noopener">카카오톡 문의</a></div>
+    </div>
+  </section>
+
+  <!-- ▼▼▼ 이달의 행사 시작 (매월 이 사이만 교체, data-promo가 붙은 곳은 기간이 끝나면 자동으로 숨김) ▼▼▼ -->
+  <div id="deals" data-promo></div>
+  <section id="s26-sale" class="wrap" data-promo>
     <p class="eyebrow">WISH YOUR GALAXY</p>
     <h2>갤럭시 3종 선착순 특가</h2>
     <p class="desc">모델별 선착순 5명. 사진을 누르면 행사 포스터를 크게 볼 수 있어요.</p>
@@ -264,7 +333,7 @@ dialog[open]{animation:zoom .35s var(--spring)}
     <p class="fine">행사 포스터 기준 안내가입니다. 선착순 마감 여부, 색상별 재고, 최종 구매 금액과 요금제 유지 조건은 매장에서 확인해 주세요.</p>
   </section>
 
-  <section id="iphone-sale" class="wrap">
+  <section id="iphone-sale" class="wrap" data-promo>
     <p class="eyebrow">GOOD BYE 2026</p>
     <h2>아이폰 연말 특별가격</h2>
     <p class="desc">지정 요금제를 6개월 쓰시면 단말 할인이 적용돼요. 제휴카드는 필요 없어요.</p>
@@ -297,7 +366,7 @@ dialog[open]{animation:zoom .35s var(--spring)}
     <p class="fine">재고와 상세 조건은 매장에 문의해 주세요.</p>
   </section>
 
-  <section id="perks" class="wrap">
+  <section id="perks" class="wrap" data-promo>
     <p class="eyebrow">함께 받는 혜택</p>
     <h2>12월에 오시면 더 챙겨 가세요</h2>
     <div class="perks">
@@ -346,6 +415,8 @@ dialog[open]{animation:zoom .35s var(--spring)}
       </article>
     </div>
   </section>
+
+  <!-- ▲▲▲ 이달의 행사 끝 ▲▲▲ -->
 
   <section id="guide" class="wrap">
     <p class="eyebrow">맞춤 상담</p>
@@ -396,6 +467,11 @@ dialog[open]{animation:zoom .35s var(--spring)}
     <div class="visit">
       <p class="eyebrow" style="color:var(--gold)">오시는 길</p>
       <h2>신음동 스타벅스 바로 옆이에요</h2>
+      <div class="way" role="list">
+        <figure role="listitem"><img src="img/way-starbucks.webp" alt="스타벅스 드라이브스루 옆 건물에 붙은 빨간 SK텔레콤 공식 인증 대리점 간판" loading="lazy" width="720" height="900"><figcaption><b>1</b>스타벅스 옆 빨간 SK 간판</figcaption></figure>
+        <figure role="listitem"><img src="img/way-front.webp" alt="흰 건물 외벽의 PS&amp;M 김천신음점 070-7470-2495 간판과 유리 매장 입구" loading="lazy" width="720" height="900"><figcaption><b>2</b>PS&amp;M 김천신음점 간판</figcaption></figure>
+        <figure role="listitem"><img src="img/way-parking.webp" alt="매장 옆 통로 끝으로 보이는 뒤편 주차장" loading="lazy" width="720" height="900"><figcaption><b>3</b>옆 통로로 들어오면 뒤편 주차장</figcaption></figure>
+      </div>
       <dl>
         <dt>주소</dt><dd>경북 김천시 시청로 49, 1층<small>PS&amp;M 직영점</small></dd>
         <dt>영업</dt><dd>09:30 – 19:30<small>휴무일은 전화나 예약 화면에서 확인해 주세요</small></dd>
@@ -425,11 +501,41 @@ dialog[open]{animation:zoom .35s var(--spring)}
 </nav>
 
 <dialog id="viewer" aria-label="행사 포스터">
-  <img alt="행사 포스터" src="">
+  <img alt="행사 포스터">
   <button type="button">닫기</button>
 </dialog>
 
 <script>
+/* ===== 이달의 행사 기간 (매월 교체) =====
+   이 시각(한국 시간)이 지나면 data-promo가 붙은 곳을 숨기고 '새 행사 준비 중' 안내를 보여 줍니다. */
+var PROMO_END = '2027-01-01T00:00:00+09:00';
+
+(function () {
+  if (Date.now() < new Date(PROMO_END).getTime()) return;
+  document.querySelectorAll('[data-promo]').forEach(function (el) { el.hidden = true; });
+  var ended = document.getElementById('promo-ended');
+  ended.hidden = false;
+  var h = location.hash.slice(1);
+  if (h && document.getElementById(h) && document.getElementById(h).closest('[data-promo]')) {
+    ended.scrollIntoView();
+  }
+})();
+
+/* 버튼 클릭 집계: 기존 사이트와 같은 이름으로 보냅니다(통계가 이어지도록). 개인정보는 보내지 않습니다. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (!a) return;
+  var href = a.getAttribute('href') || '', action = '';
+  if (href === '#s26-sale') action = 's26_details_open';
+  else if (href === '#iphone-sale') action = 'iphone_details_open';
+  else if (href.indexOf('tel:') === 0) action = 'phone_click';
+  else if (href === 'http://pf.kakao.com/_xhCxcLG/chat') action = 'kakao_chat_click';
+  else if (href.indexOf('https://talk.naver.com/') === 0) action = 'naver_talk_click';
+  else if (href.indexOf('tworldfriends.co.kr/') > -1 && /\/schedule$/.test(href)) action = 'consultation_booking_click';
+  else if (href.indexOf('https://naver.me/') === 0) action = 'map_click';
+  if (action) gtag('event', 'store_action', { action: action });
+});
+
 (function () {
   var dlg = document.getElementById('viewer');
   var img = dlg.querySelector('img');

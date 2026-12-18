@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /draft/
+Allow: /
+
+Sitemap: https://xn--4k0b440bbhdowah0o.kr/sitemap.xml
